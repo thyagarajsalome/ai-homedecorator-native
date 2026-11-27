@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "373233141743",
+    "project_id": "home-design-english-4a3db",
+    "storage_bucket": "home-design-english-4a3db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373233141743:android:8c8a5f13413fb05588581a",
+        "android_client_info": {
+          "package_name": "com.aihomedecorator.twa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBorGUGVOi3Le_0w2nmV-dCjTWauAZQUqA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
